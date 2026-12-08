@@ -1,5 +1,5 @@
 # 💫 About Me:
- if nothing ever breaks, where’s the fun? :P<br> <br><br>                   
+ if nothing ever breaks, where’s the fun? :P<br>                 
               
 
 #  GitHub Stats:
