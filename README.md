@@ -1,11 +1,14 @@
 # 💫 About Me:
- if nothing ever breaks, where’s the fun? :P<br>                 
+ if nothing ever breaks, where’s the fun? :P                 
               
 
 #  GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=alexandraene9&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=alexandraene9&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=alexandraene9&theme=dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
+
+![](https://github-readme-stats.vercel.app/api?username=alexandraene9&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+
+![](https://nirzak-streak-stats.vercel.app/?user=alexandraene9&theme=dark&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=alexandraene9&theme=dark&hide_border=true&layout=compact)
 
 
 ---
